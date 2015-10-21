@@ -3,7 +3,7 @@
 ##Members
 Rick Liao
 
-Ellen Wiberg
+*Ellen Wiberg
 
 Christopher Bentson
 
