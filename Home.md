@@ -1,10 +1,10 @@
 #Team Noble Prize
 
 ##Members
-Rick Liao
+* Rick Liao
 
-*Ellen Wiberg
+* Ellen Wiberg
 
-Christopher Bentson
+* Christopher Bentson
 
-Chrystian Bueno
+* Chrystian Bueno
