@@ -6,6 +6,28 @@ We built the our restful API to be as simple and as useful as possible. We have 
 
 ###Functionality
 
-For each model, we provide API to list out all instances of the model. In addition, our API allows users to search a particular instance of the model by referencing the model's id, or in the case of countries the country code. For prize, the API allows users to give in a parameter of a year, and the API will return all the Nobel Prizes given in that year. Similarly, the users can give a parameter of one of the six categories in Nobel Prize, and the API will return all the prizes given that are in that category.
+For each model, we provide API to list out all instances of the model. In addition, our API allows users to search a particular instance of the model by referencing the model's id, or in the case of countries the country code. 
+
+We used a simple naming convention for calling the API. To list out all instance of a model, simply call
+    
+    nobleprize.me/{model name}
+
+where {model name} can be either prize, laureate, or country.
+
+To get an instance of a prize or laureate by id, call:
+
+    nobleprize.me/{model name}/id/{id}
+
+where {model name} is prize or laureate and {id} is the id interested.
+
+To get an instance of a country by country code, call:
+
+    nobleprize.me/country/{country code}
+
+where {country code} is the country code of the country interested.
+
+For prize, the API also allows users to give in a parameter of a year, and the API will return all the Nobel Prizes given in that year. Similarly, the users can give a parameter of one of the six categories in Nobel Prize, and the API will return all the prizes given that are in that category.
+
+For laureate, the API also allows users to give a country code, and the API will return all the laureates that came from the country associated with the country code. 
 
 ##Database Models
