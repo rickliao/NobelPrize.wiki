@@ -1,4 +1,7 @@
 #Design
+
+##Database Models
+
 ##The Restful API
 ###Design Decisions
 
@@ -47,7 +50,3 @@ where {country code} is the code for the country in interest.
 Currently, our restful API does not support a lot of get requests based on a country. The only one right now is the get request based on country code. In the future, we want to implement get requests based on the number of laureates a country has or the number of Nobel Prizes the country has. For example, if a user wants to find all the countries that has more than 20 laureates they may call something like
 
     nobleprize.me/country/num_laureate/gt/20
-
-
-
-##Database Models
