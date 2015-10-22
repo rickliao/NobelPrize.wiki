@@ -1,11 +1,27 @@
 # Overview
 The Models we have chosen to represent the Nobel Prize Database are Prize, Laureate, and Country. There is a Many to 1 relationship between Laureates and Country, since one country can have many laureates, but a laureate is only born in one country. There is a many to many relationship between Prizes and Laureates, since a price can have many laureates and there is nothing preventing a laureate from winning several prizes. The reason we chose these 3 models, is because we believe that they will encompass everything required for this project.
 
-The relationships between the models can be seen in the [UML diagram](https://github.com/rickliao/NobelPrize/blob/master/UML.pdf)
+The relationships between the models can be seen in the [UML diagram](https://github.com/rickliao/NobelPrize/blob/master/UML.pdf).
 # Models
-The models were create using the SQLAlchemy extension of Flask, [Flask-SQLAlchemy](https://pythonhosted.org/Flask-SQLAlchemy/) and can be found [here]() 
+The models were created in python using the SQLAlchemy extension of Flask, [Flask-SQLAlchemy](https://pythonhosted.org/Flask-SQLAlchemy/) and can be found [here](https://github.com/rickliao/NobelPrize/blob/master/models.py). 
+
+Each model is represented by a class inheriting db.Model. Db is the database initialized using SQLAlchemy in the app itself (currently not existing). Each model defines class variables corresponding with the attributes for that model. The __init__ function is a constructor that takes in the attributes as arguments. The __repr__ function is used to show (print) a representation of an instance of a model. 
+
+Thinking about the models like tables, each attribute (or class variable) is a column in the table and each instance of the class is a row.
 ## Prize
-The Prize model aims to showcase each Nobel Prize, and links this prize to the Laureate that earned it, and from which Country that Laureate earned it from. There are 5 attributes to this table: ID, category, qualifications, year, # of laureates, and motivation. The ID will be the primary key used to identify unique prizes. Category will let us know which field this prize was in. Year tells us which year this prize was awarded. The Number of Laureates that have won this prize. There can be many Laureates per Prize a good example is the Nobel Peace Prize, there are many people that have won this prize. The qualifications for this Prize are also very important to our readers. Lastly, Motivation for this prize from the Laureates that have won the prize. We can also find which year had the most Nobel Prizes awarded, by using the year attribute.
+###About
+The Prize model aims to showcase each Nobel Prize, and links this prize to the Laureate that earned it. 
+###Attributes 
+####ID
+The ID will be the primary key used to identify unique prizes. It is an integer.
+####Category
+Category will let us know which field this prize was in. Possible categories are physics, medicine, chemistry, economics and the peace price. It is a string and cannot be null.
+####Year
+Year tells us which year this prize was awarded, from 1901 to 2014. It is an integer and cannot be null.
+####Nr of laureates
+The Number of Laureates that the prize was awarded to. In a given year in a single category, several people can be awarded the same prize. Through the link with the Laureate model, Prize also has a list of laureates so it's possible to find out the number of laureates that way too, but the existence of this attribute makes the table sortable by number of laureates. It is an integer and cannot be null.
+####Motivation.
+Motivation is the reason why this prize was awarded, in other words what this prize was awarded for. It is a string.
 
 ## Laureate
 The Laureate model aims to identify, store, and link all of the laureates that have won Nobel Prizes with the Prize they won and the Country they won that prize in. There are 5 main attributes to this table: ID, name, number of prizes, date of birth, and gender. The ID is the primary key for each unique Laureate. The name of the laurate is stored in the name attribute. Number of Prizes won stores how many prizes in total this person has won. Date of Birth clearly just stores when that Laurate was born. Gender will obviously store the gender of the individual for comparisons. We can use Number of Prizes to rank the Laureates by how impactful they were in their life. The more Prizes the more impact that had on a global level, and we can extrapolate this data easily with this attribute. 
@@ -13,4 +29,9 @@ The Laureate model aims to identify, store, and link all of the laureates that h
 ## Country
 The Country model will be used to compare countries on how many Nobel Prizes they have won. There are 6 main attributes to this table: ID, Country Code, Name, Number of Laureates, Number of Prizes, and population. The ID is the primary key for each country. The Country Code is the abbreviation of each country's name and will be used for associating the winners with this country. Number of Laureates will show how many Laureates have won from this country, which is a metric we can use to show which country produces the most Laureates. Number of Prizes will show the total number of Prizes awarded to that particular country, which will allow another form of comparison among countries. Population will show that country's population and will allow us to provide more statistical analysis upon the data we have collected in respect to number of prizes/laureates per population. 
 
+##Relationships
+###Prize-Laureate
+
+
 # Testing
+Unit tests for the models can be found [here]. 
