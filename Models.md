@@ -1,7 +1,7 @@
 # Overview
 The Models we have chosen to represent the Nobel Prize Database are Prize, Laureate, and Country. There is a many to 1 relationship between Prizes and Country. There is also another Many to 1 relationship between Laureates and Country. There is a many to many relationship between Prizes and Laureates. The reason we chose these 3 models, is because we believe that they will encompass everything required for this project.
 
-The relationships between the models can be seen in the [UML diagram](https://github.com/rickliao/NobelPrize/blob/master/UML.pdf
+The relationships between the models can be seen in the [UML diagram](https://github.com/rickliao/NobelPrize/blob/master/UML.pdf)
 # Models
 
 ## Prize
