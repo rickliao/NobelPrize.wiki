@@ -12,7 +12,7 @@ Thinking about the models like tables, each attribute (or class variable) is a c
 ###About
 The Prize model aims to showcase each Nobel Prize, and links this prize to the Laureate that earned it. 
 ###Attributes 
-**ID:** The ID will be the primary key used to identify unique prizes. It is an integer.
+**ID:** The ID will be the primary key used to identify unique prizes. It is an integer and cannot be null.
 
 **Category:** Category will let us know which field this prize was in. Possible categories are physics, medicine, chemistry, economics and the peace price. It is a string and cannot be null.
 
@@ -25,10 +25,19 @@ The Prize model aims to showcase each Nobel Prize, and links this prize to the L
 **Laureates:** Laureates is a list of the laureates that were awarded this price. Each laureate in this list is an instance of the laureate class. This class variable is a relationship rather than a column that references the Laureate class and the additional relationship table. The backref part of the relationship is to connect back to the Prizes table from Laureate.
 
 ###Relationships
-Prize-Laureate: Prize and Laureate have a many to many relationship. To represent this, there is an extra table (not class) called laureates that maps prize id attributes to laureate id attributes. 
+**Prize-Laureate:** Prize and Laureate have a many to many relationship. To represent this, there is an extra table (not class) called laureates that maps prize id attributes to laureate id attributes. 
 
 ## Laureate
-The Laureate model aims to identify, store, and link all of the laureates that have won Nobel Prizes with the Prize they won and the Country they won that prize in. There are 5 main attributes to this table: ID, name, number of prizes, date of birth, and gender. The ID is the primary key for each unique Laureate. The name of the laurate is stored in the name attribute. Number of Prizes won stores how many prizes in total this person has won. Date of Birth clearly just stores when that Laurate was born. Gender will obviously store the gender of the individual for comparisons. We can use Number of Prizes to rank the Laureates by how impactful they were in their life. The more Prizes the more impact that had on a global level, and we can extrapolate this data easily with this attribute. 
+###About
+The Laureate model aims to identify, store, and link all of the laureates that have won Nobel Prizes with the Prize they won and the Country they were born in. 
+###Attributes 
+**ID:**The ID is the primary key for each unique Laureate. It is an integer and cannot be null.
+
+**Name:**The name of the laureate is stored in the name attribute. It is a string and cannot be null.
+**Nr of Prizes:** Stores how many prizes in total this person has won. Will very likely be 1 but can in theory be any number larger than 0. It is an integer and cannot be null.
+**Date of Birth:** Clearly just stores when that laureate was born. It is a datetime object and cannot be null. 
+**Gender:** Gender will obviously store the gender of the individual for comparisons like how many male vs female laureates are there. It is a one character string, "M" or "F". 
+**Country Id:** The country code of the country the laureate was born in. It is a relationship rather than a column, linking to the Country table. The foreign key link is the country code. 
 
 ## Country
 The Country model will be used to compare countries on how many Nobel Prizes they have won. There are 6 main attributes to this table: ID, Country Code, Name, Number of Laureates, Number of Prizes, and population. The ID is the primary key for each country. The Country Code is the abbreviation of each country's name and will be used for associating the winners with this country. Number of Laureates will show how many Laureates have won from this country, which is a metric we can use to show which country produces the most Laureates. Number of Prizes will show the total number of Prizes awarded to that particular country, which will allow another form of comparison among countries. Population will show that country's population and will allow us to provide more statistical analysis upon the data we have collected in respect to number of prizes/laureates per population. 
