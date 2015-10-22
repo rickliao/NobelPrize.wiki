@@ -82,4 +82,4 @@ The unit tests were created using TestCase from Flask testing and unittest. Ther
 
 **Filter:** Query the database on certain criteria and make sure expected instances are returned.
 
-**Filter:** Query the database on certain criteria and make sure expected instances are returned.
+**Add and delete:** Add another instance to the database. Make sure nr of instances in the database has increased to the right number. Delete some instances. Make sure querying the database reflects the change.
