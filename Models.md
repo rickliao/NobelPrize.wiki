@@ -12,20 +12,20 @@ Thinking about the models like tables, each attribute (or class variable) is a c
 ###About
 The Prize model aims to showcase each Nobel Prize, and links this prize to the Laureate that earned it. 
 ###Attributes 
-    *ID: The ID will be the primary key used to identify unique prizes. It is an integer.
+ID: The ID will be the primary key used to identify unique prizes. It is an integer.
 
-    *Category: Category will let us know which field this prize was in. Possible categories are physics, medicine, chemistry, economics and the peace price. It is a string and cannot be null.
+Category: Category will let us know which field this prize was in. Possible categories are physics, medicine, chemistry, economics and the peace price. It is a string and cannot be null.
 
-    *Year: Year tells us which year this prize was awarded, from 1901 to 2014. It is an integer and cannot be null.
+Year: Year tells us which year this prize was awarded, from 1901 to 2014. It is an integer and cannot be null.
 
-    *Nr of laureates: The Number of Laureates that the prize was awarded to. In a given year in a single category, several people can be awarded the same prize. Through the link with the Laureate model, Prize also has a list of laureates so it's possible to find out the number of laureates that way too, but the existence of this attribute makes the table sortable by number of laureates. It is an integer and cannot be null.
+Nr of laureates: The Number of Laureates that the prize was awarded to. In a given year in a single category, several people can be awarded the same prize. Through the link with the Laureate model, Prize also has a list of laureates so it's possible to find out the number of laureates that way too, but the existence of this attribute makes the table sortable by number of laureates. It is an integer and cannot be null.
 
-    *Motivation: Motivation is the reason why this prize was awarded, in other words what this prize was awarded for. It is a string.
+Motivation: Motivation is the reason why this prize was awarded, in other words what this prize was awarded for. It is a string.
 
-    *Laureates: Laureates is a list of the laureates that were awarded this price. Each laureate in this list is an instance of the laureate class.
+Laureates: Laureates is a list of the laureates that were awarded this price. Each laureate in this list is an instance of the laureate class. This class variable is a relationship rather than a column that references the Laureate class and the additional relationship table. The backref part of the relationship is to connect back to the Prizes table from Laureate.
 
 ###Relationships
-
+Prize-Laureate: Prize and Laureate have a many to many relationship. To represent this, there is an extra table (not class) called laureates that maps prize id attributes to laureate id attributes. 
 
 ## Laureate
 The Laureate model aims to identify, store, and link all of the laureates that have won Nobel Prizes with the Prize they won and the Country they won that prize in. There are 5 main attributes to this table: ID, name, number of prizes, date of birth, and gender. The ID is the primary key for each unique Laureate. The name of the laurate is stored in the name attribute. Number of Prizes won stores how many prizes in total this person has won. Date of Birth clearly just stores when that Laurate was born. Gender will obviously store the gender of the individual for comparisons. We can use Number of Prizes to rank the Laureates by how impactful they were in their life. The more Prizes the more impact that had on a global level, and we can extrapolate this data easily with this attribute. 
