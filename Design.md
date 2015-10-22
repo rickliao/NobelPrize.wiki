@@ -26,7 +26,12 @@ To get an instance of a country by country code, call:
 
 where {country code} is the country code of the country interested.
 
-For prize, the API also allows users to give in a parameter of a year, and the API will return all the Nobel Prizes given in that year. Similarly, the users can give a parameter of one of the six categories in Nobel Prize, and the API will return all the prizes given that are in that category.
+For prize, the API also allows users to give in a parameter of a year, and the API will return all the Nobel Prizes given in that year. Similarly, the users can give a parameter of one of the six categories in Nobel Prize, and the API will return all the prizes given that are in that category. The syntax of the calls are as follows:
+
+    nobleprize.me/prize/year/{year}
+    nobleprize.me/prize/category/{category}
+
+where {year} denotes the year in integer interested, and {category} denotes one of the six categories (peace, literature, physics, economics, chemistry, and medicine) in Noble Prize.
 
 For laureate, the API also allows users to give a country code, and the API will return all the laureates that came from the country associated with the country code. 
 
