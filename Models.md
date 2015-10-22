@@ -68,4 +68,18 @@ Laureates is a list of the laureates that were born in this country. Each laurea
 **Country-Laureate:**
 
 # Testing
-Unit tests for the models can be found [here]. 
+Unit tests for the models can be found [here](https://github.com/rickliao/NobelPrize/blob/master/tests.py).
+
+The unit tests were created using TestCase from Flask testing and unittest. There are 3 test classes, one for each of the models, and each test class has 3 tests. In each class the database is built, tests are run and then the tables are destroyed. That way, each model is tested independently. Each test class has:
+
+**Create app:** First thing that runs. Creates the app with the database uri flag set to a test database. That way there is no way to affect the data in the actual database used on the website. 
+
+**Set up:** Runs before the tests. Creates all the tables. Creates some instances of the models and puts them in the database. Commits the changes. 
+
+**Tear down:** Runs after the tests. Removes the session and drops all the created tables. 
+
+**Get all:** Query the database and make sure the expected number of instances are there.
+
+**Filter:** Query the database on certain criteria and make sure expected instances are returned.
+
+**Filter:** Query the database on certain criteria and make sure expected instances are returned.
