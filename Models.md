@@ -31,17 +31,41 @@ The Prize model aims to showcase each Nobel Prize, and links this prize to the L
 ###About
 The Laureate model aims to identify, store, and link all of the laureates that have won Nobel Prizes with the Prize they won and the Country they were born in. 
 ###Attributes 
-**ID:**The ID is the primary key for each unique Laureate. It is an integer and cannot be null.
+**ID:** The ID is the primary key for each unique Laureate. It is an integer and cannot be null.
 
-**Name:**The name of the laureate is stored in the name attribute. It is a string and cannot be null.
+**Name:** The name of the laureate is stored in the name attribute. It is a string and cannot be null.
+
 **Nr of Prizes:** Stores how many prizes in total this person has won. Will very likely be 1 but can in theory be any number larger than 0. It is an integer and cannot be null.
+
 **Date of Birth:** Clearly just stores when that laureate was born. It is a datetime object and cannot be null. 
+
 **Gender:** Gender will obviously store the gender of the individual for comparisons like how many male vs female laureates are there. It is a one character string, "M" or "F". 
+
 **Country Id:** The country code of the country the laureate was born in. It is a relationship rather than a column, linking to the Country table. The foreign key link is the country code. 
 
-## Country
-The Country model will be used to compare countries on how many Nobel Prizes they have won. There are 6 main attributes to this table: ID, Country Code, Name, Number of Laureates, Number of Prizes, and population. The ID is the primary key for each country. The Country Code is the abbreviation of each country's name and will be used for associating the winners with this country. Number of Laureates will show how many Laureates have won from this country, which is a metric we can use to show which country produces the most Laureates. Number of Prizes will show the total number of Prizes awarded to that particular country, which will allow another form of comparison among countries. Population will show that country's population and will allow us to provide more statistical analysis upon the data we have collected in respect to number of prizes/laureates per population. 
+###Relationships
+**Laureate-Prize:**
 
+**Laureate-Country:**
+
+## Country
+###About
+The Country model will be used to compare countries on how many Nobel Prizes they have won and how many laureates they have. 
+###Attributes
+**ID:** The ID is the primary key for each country. 
+
+**Country Code:** The Country Code is the abbreviation of each country's name and will be used for associating the winners with this country. It is the unique primary key and is a two character string. The country code is used as the unique identifier because it 
+
+**Nr of Laureates:** Number of Laureates will show how many Laureates have won from this country, which is a metric we can use to show which country produces the most Laureates. The laureates associated with a country are the laureates who were born there. It is an integer of at least 1 that cannot be null. 
+
+**Nr of Prizes:** Number of Prizes will show the total number of Prizes awarded to that particular country, meaning the number of prizes awarded to people born in this country. This might be different from number of laureates because one prize may be awarded to several laureates. It is an integer of at least 1 that cannot be null.
+
+**Population:** Population will show that country's population and will allow us to provide more statistical analysis upon the data we have collected in respect to number of prizes/laureates per population. It is an integer and cannot be null.
+
+**Laureates:**
+Laureates is a list of the laureates that were born in this country. Each laureate in this list is an instance of the laureate class. This class variable is a relationship rather than a column that references the Laureate class by laureate id. The backref part of the relationship is to connect back to the Country table from Laureate.
+###Relationships
+**Country-Laureate:**
 
 # Testing
 Unit tests for the models can be found [here]. 
