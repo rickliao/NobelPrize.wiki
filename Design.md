@@ -1,7 +1,4 @@
 #Design
-
-##Database Models
-
 ##The Restful API
 ###Design Decisions
 
