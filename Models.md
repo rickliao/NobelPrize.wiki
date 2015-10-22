@@ -1,9 +1,9 @@
 # Overview
-The Models we have chosen to represent the Nobel Prize Database are Prize, Laureate, and Country. There is a many to 1 relationship between Prizes and Country. There is also another Many to 1 relationship between Laureates and Country. There is a many to many relationship between Prizes and Laureates. The reason we chose these 3 models, is because we believe that they will encompass everything required for this project.
+The Models we have chosen to represent the Nobel Prize Database are Prize, Laureate, and Country. There is a Many to 1 relationship between Laureates and Country, since one country can have many laureates, but a laureate is only born in one country. There is a many to many relationship between Prizes and Laureates, since a price can have many laureates and there is nothing preventing a laureate from winning several prizes. The reason we chose these 3 models, is because we believe that they will encompass everything required for this project.
 
 The relationships between the models can be seen in the [UML diagram](https://github.com/rickliao/NobelPrize/blob/master/UML.pdf)
 # Models
-
+The models were create using the SQLAlchemy extension of Flask, [Flask-SQLAlchemy](https://pythonhosted.org/Flask-SQLAlchemy/) and can be found [here]() 
 ## Prize
 The Prize model aims to showcase each Nobel Prize, and links this prize to the Laureate that earned it, and from which Country that Laureate earned it from. There are 5 attributes to this table: ID, category, qualifications, year, # of laureates, and motivation. The ID will be the primary key used to identify unique prizes. Category will let us know which field this prize was in. Year tells us which year this prize was awarded. The Number of Laureates that have won this prize. There can be many Laureates per Prize a good example is the Nobel Peace Prize, there are many people that have won this prize. The qualifications for this Prize are also very important to our readers. Lastly, Motivation for this prize from the Laureates that have won the prize. We can also find which year had the most Nobel Prizes awarded, by using the year attribute.
 
