@@ -13,11 +13,17 @@ Thinking about the models like tables, each attribute (or class variable) is a c
 The Prize model aims to showcase each Nobel Prize, and links this prize to the Laureate that earned it. 
 ###Attributes 
 *ID: The ID will be the primary key used to identify unique prizes. It is an integer.
+
 *Category: Category will let us know which field this prize was in. Possible categories are physics, medicine, chemistry, economics and the peace price. It is a string and cannot be null.
+
 *Year: Year tells us which year this prize was awarded, from 1901 to 2014. It is an integer and cannot be null.
+
 *Nr of laureates: The Number of Laureates that the prize was awarded to. In a given year in a single category, several people can be awarded the same prize. Through the link with the Laureate model, Prize also has a list of laureates so it's possible to find out the number of laureates that way too, but the existence of this attribute makes the table sortable by number of laureates. It is an integer and cannot be null.
+
 *Motivation: Motivation is the reason why this prize was awarded, in other words what this prize was awarded for. It is a string.
+
 *Laureates: Laureates is a list of the laureates that were awarded this price. Each laureate in this list is an instance of the laureate class.
+
 ###Relationships
 
 
