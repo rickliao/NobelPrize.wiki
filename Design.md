@@ -33,9 +33,9 @@ For prize, the API also allows users to give in a parameter of a year, and the A
     nobleprize.me/prize/year/{year}
     nobleprize.me/prize/category/{category}
 
-We decided not to offer get request on a single prize, i.e. request based on a particular year and category, because it seems redundant. A request on a year will only return six prizes, and the users can simply choose whichever one that is useful to them. 
-
 where {year} denotes the year in integer interested, and {category} denotes one of the six categories (peace, literature, physics, economics, chemistry, and medicine) in Noble Prize.
+
+We decided not to offer get request on a single prize, i.e. request based on a particular year and category, because it seems redundant. A request on a year will only return six prizes, and the users can simply choose whichever one that is useful to them. 
 
 For laureate, the API also allows users to give a country code, and the API will return all the laureates that came from the country associated with the country code. This is useful to find all the laureates from a country, and one can use this information in many ways, including doing interesting statistics between number of Noble Prizes and countries. The syntax of the call is as follows:
 
