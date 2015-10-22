@@ -44,9 +44,9 @@ The Laureate model aims to identify, store, and link all of the laureates that h
 **Country Id:** The country code of the country the laureate was born in. It is a relationship rather than a column, linking to the Country table. The foreign key link is the country code. 
 
 ###Relationships
-**Laureate-Prize:**
+**Laureate-Prize:** Laureate and Prize have a many to many reltionship, represented in the additional table laureates. See Prize relationships for further details. 
 
-**Laureate-Country:**
+**Laureate-Country:** Laureate and country have a 1 to many relationship seen in the foreign key attribute of each of the models. In Laureate the foreign key is a country code. 
 
 ## Country
 ###About
@@ -65,7 +65,7 @@ The Country model will be used to compare countries on how many Nobel Prizes the
 **Laureates:**
 Laureates is a list of the laureates that were born in this country. Each laureate in this list is an instance of the laureate class. This class variable is a relationship rather than a column that references the Laureate class by laureate id. The backref part of the relationship is to connect back to the Country table from Laureate.
 ###Relationships
-**Country-Laureate:**
+**Country-Laureate:** Country and Laureate have a 1 to many relationship seen in the foreign key attribute of each of the models. In Country one of the attributes is laureate, which maps to all Laureates with this country's country code. 
 
 # Testing
 Unit tests for the models can be found [here](https://github.com/rickliao/NobelPrize/blob/master/tests.py).
