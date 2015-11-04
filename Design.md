@@ -12,13 +12,13 @@ For each model, we provide API to list out all instances of the model. In additi
 
 We used a simple naming convention for calling the API. To list out all instance of a model, simply call
     
-    nobleprize.me/{model name}
+    nobleprize.me/api/{model name}
 
 where {model name} can be either prize, laureate, or country.
 
 To get an instance of a prize or laureate by id, call:
 
-    nobleprize.me/{model name}/id/{id}
+    nobleprize.me/{model name}/{id}
 
 where {model name} is prize or laureate and {id} is the id interested.
 
