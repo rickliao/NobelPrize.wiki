@@ -30,19 +30,19 @@ where {country code} is the country code of the country interested.
 ###Querying 
 Aside from getting all prizes, laureates and countries, or just one based on id or country code, there are also a number of parameters that can be applied to get more specialized results. Using a query parameter, q, allows one to specify filters and sorting options on the result to get for example all prizes in a given year or all countries with a population greater than a certain value. The parameter q needs to be a json string used in the following way:
 
-    nobleprize.me/api/{model name}/q={json string}
+    nobleprize.me/api/{model name}?q={json string}
 
 To apply a filter:
 
-    nobleprize.me/api/{model name}/q={"filters":[{"name":<field name>,"op":<operation>,"val":<value>}]}
+    nobleprize.me/api/{model name}?q={"filters":[{"name":<field name>,"op":<operation>,"val":<value>}]}
 
 For example, to filter countries on population greater than 10000000:
 
-    nobleprize.me/api/countries/q={"filters":[{"name":"population","op":">","val":10000000}]}
+    nobleprize.me/api/countries?q={"filters":[{"name":"population","op":">","val":10000000}]}
 
 Several filters can be applied at once. For example, physics prizes after 1950: 
 
-    nobleprize.me/api/prize/q={"filters":[{"name":"year","op":">","val":1950},{"name":"category","op":"==","val":"physics"}]}
+    nobleprize.me/api/prize?q={"filters":[{"name":"year","op":">","val":1950},{"name":"category","op":"==","val":"physics"}]}
 
 The "name" field is the name of an attribute of the model. "op" is an operator in the form of a string, like ">", "==", "!=" and so on (find all valid operators [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#operators)). "val" is the value to filter on. 
 
@@ -51,12 +51,37 @@ There are other options beside filtering, like sorting and grouping. All query o
 ###Return format
 Doing a GET on any of the URIs described above will return data from the database in JSON format. For example:
     
-    GET nobleprize.me/api/laureate/{id}
+    GET nobleprize.me/api/prize/{id}
 
 will return:
 
+    {
+      "category": "physics",
+      "id": 13,
+      "laureates": [
+      {
+        "country_id": "BE",
+        "date_of_birth": "1932-11-06",
+        "gender": "male",
+        "id": 25,
+        "name": "François Englert",
+        "nr_prizes": 1,
+        "url": "/laureates/François_Englert"
+      },
+      {
+        "country_id": "GB",
+        "date_of_birth": "1929-05-29",
+        "gender": "male",
+        "id": 26,
+        "name": "Peter W. Higgs",
+        "nr_prizes": 1,
+        "url": "/laureates/Peter_W._Higgs"
+      }],
+      "nr_laureates": 2,
+      "year": 2013
+    }
 
-Because laureates have a relationship with prizes and countries, the full instances of this laureate's prize and country will also be returned as part of the response. Similarly, doing a GET on prizes will return prize instances with all its laureates and doing a GET on country will return all its laureates. It is only applicable one level down, so querying on a prize won't give you a price nested with laureates nested with prices nested with laureates and so on.
+Because prizes have a relationship with laureates, the full instances of this prize's laureates will also be returned as part of the response. Similarly, doing a GET on countries will return all laureates in the response for that country. It is only applicable one level down, so querying on a prize won't give you a price nested with laureates nested with prices nested with laureates and so on.
 
 ##Implementation
 The API was implemented using a [Flask Rest-Extension](https://flask-restless.readthedocs.org/en/latest/index.html) designed to work together with models defined using SQLAlchemy. 
