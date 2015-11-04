@@ -18,20 +18,20 @@ where {model name} can be either prize, laureate, or country.
 
 To get an instance of a prize or laureate by id, call:
 
-    nobleprize.me/{model name}/{id}
+    nobleprize.me/api/{model name}/{id}
 
 where {model name} is prize or laureate and {id} is the id interested.
 
 To get an instance of a country by country code, call:
 
-    nobleprize.me/country/{country code}
+    nobleprize.me/api/country/{country code}
 
 where {country code} is the country code of the country interested.
 
 For prize, the API also allows users to give in a parameter of a year, and the API will return all the Nobel Prizes given in that year. Similarly, the users can give a parameter of one of the six categories in Nobel Prize, and the API will return all the prizes given that are in that category. The syntax of the calls are as follows:
 
-    nobleprize.me/prize/year/{year}
-    nobleprize.me/prize/category/{category}
+    nobleprize.me/api/prize/year/{year}
+    nobleprize.me/api/prize/category/{category}
 
 where {year} denotes the year in integer interested, and {category} denotes one of the six categories (peace, literature, physics, economics, chemistry, and medicine) in Noble Prize.
 
@@ -39,11 +39,11 @@ We decided not to offer get request on a single prize, i.e. request based on a p
 
 For laureate, the API also allows users to give a country code, and the API will return all the laureates that came from the country associated with the country code. This is useful to find all the laureates from a country, and one can use this information in many ways, including doing interesting statistics between number of Noble Prizes and countries. The syntax of the call is as follows:
 
-    nobleprize.me/laureate/country/{country code}
+    nobleprize.me/api/laureate/country/{country code}
 
 where {country code} is the code for the country in interest.
 
 ###Future Implmentation
 Currently, our restful API does not support a lot of get requests based on a country. The only one right now is the get request based on country code. In the future, we want to implement get requests based on the number of laureates a country has or the number of Nobel Prizes the country has. For example, if a user wants to find all the countries that has more than 20 laureates they may call something like
 
-    nobleprize.me/country/num_laureate/gt/20
+    nobleprize.me/api/country/num_laureate/gt/20
