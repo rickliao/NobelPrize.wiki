@@ -49,7 +49,7 @@ The "name" field is the name of an attribute of the model. "op" is an operator i
 There are other options beside filtering, like sorting and grouping. All query options, as defined by the API extension, can be found [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#query-format).
 
 ###Return format
-Doing a GET on any of the URIs described above will return data from the database in JSON format. For example:
+Doing a GET on any of the URIs described above will return data from the database in JSON format. By default, the attributes will be ordered alphabetically. For example:
     
     GET nobleprize.me/api/prize/13
 
@@ -58,25 +58,27 @@ will return:
     {
       "category": "physics",
       "id": 13,
-      "laureates": [
-      {
-        "country_id": "BE",
-        "date_of_birth": "1932-11-06",
-        "gender": "male",
-        "id": 25,
-        "name": "François Englert",
-        "nr_prizes": 1,
-        "url": "/laureates/François_Englert"
-      },
-      {
-        "country_id": "GB",
-        "date_of_birth": "1929-05-29",
-        "gender": "male",
-        "id": 26,
-        "name": "Peter W. Higgs",
-        "nr_prizes": 1,
-        "url": "/laureates/Peter_W._Higgs"
-      }],
+      "laureates": 
+      [
+        {
+          "country_id": "BE",
+          "date_of_birth": "1932-11-06",
+          "gender": "male",
+          "id": 25,
+          "name": "François Englert",
+          "nr_prizes": 1,
+          "url": "/laureates/François_Englert"
+        },
+        {
+          "country_id": "GB",
+          "date_of_birth": "1929-05-29",
+          "gender": "male",
+          "id": 26,
+          "name": "Peter W. Higgs",
+          "nr_prizes": 1,
+          "url": "/laureates/Peter_W._Higgs"
+        }
+      ],
       "nr_laureates": 2,
       "year": 2013
     }
