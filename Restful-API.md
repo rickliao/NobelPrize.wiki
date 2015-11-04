@@ -27,22 +27,24 @@ To get an instance of a country by country code, call:
 
 where {country code} is the country code of the country interested.
 
-For prize, the API also allows users to give in a parameter of a year, and the API will return all the Nobel Prizes given in that year. Similarly, the users can give a parameter of one of the six categories in Nobel Prize, and the API will return all the prizes given that are in that category. The syntax of the calls are as follows:
+Aside from getting all prizes, laureates and countries, or just one based on id or country code, there are also a number of parameters that can be applied to get more specialized results. Using a query parameter, q, allows one to specify filters and sorting options on the result to get for example all prizes in a given year or all countries with a population greater than a certain value. The parameter q needs to be a json string used in the following way:
 
-    nobleprize.me/api/prize/year/{year}
-    nobleprize.me/api/prize/category/{category}
+    nobleprize.me/api/{model name}/q={json string}
 
-where {year} denotes the year in integer interested, and {category} denotes one of the six categories (peace, literature, physics, economics, chemistry, and medicine) in Noble Prize.
+To apply a filter:
 
-We decided not to offer get request on a single prize, i.e. request based on a particular year and category, because it seems redundant. A request on a year will only return six prizes, and the users can simply choose whichever one that is useful to them. 
+    nobleprize.me/api/{model name}/q={"filters":[{"name":<field name>,"op":<operation>,"val":<value>}]}
 
-For laureate, the API also allows users to give a country code, and the API will return all the laureates that came from the country associated with the country code. This is useful to find all the laureates from a country, and one can use this information in many ways, including doing interesting statistics between number of Noble Prizes and countries. The syntax of the call is as follows:
+For example, to filter countries on population greater than 10000000:
 
-    nobleprize.me/api/laureate/country/{country code}
+    nobleprize.me/api/countries/q={"filters":[{"name":"population","op":">","val":10000000}]}
 
-where {country code} is the code for the country in interest.
+Several filters can be applied at once. For example, physics prizes after 1950: 
 
-##Future Implmentation
-Currently, our restful API does not support a lot of get requests based on a country. The only one right now is the get request based on country code. In the future, we want to implement get requests based on the number of laureates a country has or the number of Nobel Prizes the country has. For example, if a user wants to find all the countries that has more than 20 laureates they may call something like
+    nobleprize.me/api/countries/q={"filters":[{"name":"year","op":">","val":1950},{"name":"category","op":"==","val":"physics"}]}
 
-    nobleprize.me/api/country/num_laureate/gt/20
+The "name" field is the name of an attribute of the model. "op" is an operation in the form of a string, like ">", "==", "!=" and so on (find all valid operation [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#operators)). "val" is the value to filter on. 
+
+There are other options beside filtering, like sorting and grouping. All query options can be found [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#query-format)
+
+##Implementation
