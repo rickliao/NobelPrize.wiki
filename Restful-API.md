@@ -46,10 +46,23 @@ Several filters can be applied at once. For example, physics prizes after 1950:
 
 The "name" field is the name of an attribute of the model. "op" is an operator in the form of a string, like ">", "==", "!=" and so on (find all valid operators [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#operators)). "val" is the value to filter on. 
 
-There are other options beside filtering, like sorting and grouping. All query options, as defined by the API extension, can be found [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#query-format)
+There are other options beside filtering, like sorting and grouping. All query options, as defined by the API extension, can be found [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#query-format).
 
 ###Return format
-Doing a GET on any of the URIs described above will return data from the database in JSON format.
+Doing a GET on any of the URIs described above will return data from the database in JSON format. For example:
+    
+    GET nobleprize.me/api/laureate/{id}
+
+will return:
+
+
+Because laureates have a relationship with prizes and countries, the full instances of this laureate's prize and country will also be returned as part of the response. Similarly, doing a GET on prizes will return prize instances with all its laureates and doing a GET on country will return all its laureates. It is only applicable one level down, so querying on a prize won't give you a price nested with laureates nested with prices nested with laureates and so on.
 
 ##Implementation
 The API was implemented using a [Flask Rest-Extension](https://flask-restless.readthedocs.org/en/latest/index.html) designed to work together with models defined using SQLAlchemy. 
+
+In the code an API manager is instantiated using the app and database objects. The manager is then used to create APIs for each of the model objects, which have been defined in SQLAlchemy. The methods, GET only in this case, and the columns to be used are passed in as parameters:
+
+    manager = APIManager(app, flask_sqlalchemy_db=db)
+    manager.create_api(Prize, methods=['GET'], include_columns=['id', 'category', 'laureates', 'year', 'nr_laureates']) 
+
