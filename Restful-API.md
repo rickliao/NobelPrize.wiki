@@ -6,7 +6,7 @@ We built the our restful API to be as simple and as useful as possible. We have 
 What about countries? How come one cannot post information about a country if a country can exist without producing a Nobel Prize winner? We decided the convention that if the country does not exist in our database, then that country has not produced a Nobel Prize winner. After all, this is a Nobel Prize API, if one wants information about countries, there are a ton of countries restful API out there that will provide even more complete information. 
 
 ##Functionality
-
+###List instances
 For each model, we provide API to list out all instances of the model. In addition, our API allows users to search a particular instance of the model by referencing the model's id, or in the case of countries the country code. 
 
 We used a simple naming convention for calling the API. To list out all instance of a model, simply call
@@ -27,6 +27,7 @@ To get an instance of a country by country code, call:
 
 where {country code} is the country code of the country interested.
 
+###Querying 
 Aside from getting all prizes, laureates and countries, or just one based on id or country code, there are also a number of parameters that can be applied to get more specialized results. Using a query parameter, q, allows one to specify filters and sorting options on the result to get for example all prizes in a given year or all countries with a population greater than a certain value. The parameter q needs to be a json string used in the following way:
 
     nobleprize.me/api/{model name}/q={json string}
@@ -41,10 +42,14 @@ For example, to filter countries on population greater than 10000000:
 
 Several filters can be applied at once. For example, physics prizes after 1950: 
 
-    nobleprize.me/api/countries/q={"filters":[{"name":"year","op":">","val":1950},{"name":"category","op":"==","val":"physics"}]}
+    nobleprize.me/api/prize/q={"filters":[{"name":"year","op":">","val":1950},{"name":"category","op":"==","val":"physics"}]}
 
-The "name" field is the name of an attribute of the model. "op" is an operation in the form of a string, like ">", "==", "!=" and so on (find all valid operation [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#operators)). "val" is the value to filter on. 
+The "name" field is the name of an attribute of the model. "op" is an operator in the form of a string, like ">", "==", "!=" and so on (find all valid operators [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#operators)). "val" is the value to filter on. 
 
-There are other options beside filtering, like sorting and grouping. All query options can be found [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#query-format)
+There are other options beside filtering, like sorting and grouping. All query options, as defined by the API extension, can be found [here](https://flask-restless.readthedocs.org/en/latest/searchformat.html#query-format)
+
+###Return format
+Doing a GET on any of the URIs described above will return data from the database in JSON format.
 
 ##Implementation
+The API was implemented using a [Flask Rest-Extension](https://flask-restless.readthedocs.org/en/latest/index.html) designed to work together with models defined using SQLAlchemy. 
