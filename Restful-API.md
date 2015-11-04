@@ -51,7 +51,7 @@ There are other options beside filtering, like sorting and grouping. All query o
 ###Return format
 Doing a GET on any of the URIs described above will return data from the database in JSON format. For example:
     
-    GET nobleprize.me/api/prize/{id}
+    GET nobleprize.me/api/prize/13
 
 will return:
 
