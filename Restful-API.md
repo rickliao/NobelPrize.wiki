@@ -38,7 +38,7 @@ To apply a filter:
 
 For example, to filter countries on population greater than 10000000:
 
-    nobleprize.me/api/countries?q={"filters":[{"name":"population","op":">","val":10000000}]}
+    nobleprize.me/api/country?q={"filters":[{"name":"population","op":">","val":10000000}]}
 
 Several filters can be applied at once. For example, physics prizes after 1950: 
 
