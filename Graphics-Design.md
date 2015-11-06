@@ -1,1 +1,4 @@
-sdfsf
+#Graphics Design
+
+##Layout
+The layout for a Nobel Prize website should be able to show intelligence and elegance. The colors black, white and grey have a sense of intelligence and vintage, and that's why those colors are this website's color scheme. Some pages are dark while others a bright to have a nice contrast when navigating through the website. The navigation bar is probably the most important part of this website not only because of its functionality but it also shows up in every page. Having the navigation bar text in cursive shows formality and inverting the color is also playful. In the information pages, we added a blurry effect on the text box that contains the information to add layering into the website. This makes the text pop as the user reads it.
