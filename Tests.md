@@ -1,5 +1,5 @@
 #Tests
-Currently all of our tests are insides tests.py
+Currently all of our tests are inside tests.py
 
 ##Test setup
 To create a new test just append a new function to the tests.py file, or create a new file and append it to the makefile test.
