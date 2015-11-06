@@ -2,6 +2,8 @@
 
 **[Introduction](https://github.com/rickliao/NobelPrize/wiki/introduction)**
 
+**[Graphics Design](https://github.com/rickliao/NobelPrize/wiki/Graphics-Design)**
+
 **[Models](https://github.com/rickliao/NobelPrize/wiki/models)**
 
 **[Database](https://github.com/rickliao/NobelPrize/wiki/database)**
