@@ -6,6 +6,6 @@
 
 [Database](https://github.com/rickliao/NobelPrize/wiki/database)
 
-[Restful API](https://github.com/rickliao/NobelPrize/wiki/restful_api)
+[Restful API](https://github.com/rickliao/NobelPrize/wiki/restful-api)
 
 [Tests](https://github.com/rickliao/NobelPrize/wiki/tests)
