@@ -10,6 +10,6 @@
 
 **[Restful API](https://github.com/rickliao/NobelPrize/wiki/restful-api)**
 
-**[Search Capability](https://github.com/rickliao/NobelPrize/wiki/Search-Capbability)**
+**[Search Capability](https://github.com/rickliao/NobelPrize/wiki/Search-Capability)**
 
 **[Tests](https://github.com/rickliao/NobelPrize/wiki/tests)**
