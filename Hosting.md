@@ -4,7 +4,7 @@ We used a server from Rackspace to host our website. The server is "general purp
 
 ![](https://github.com/rickliao/NobelPrize/blob/master/static/spec.png)
 
-Needless to say, the server contains all the software and libraries required by our website, including Python3 and the various flask extensions. 
+Needless to say, the server contains all the software and libraries required by our website, including Python3 and the various flask extensions as mentioned throughout the wiki.
 
 ##Security
 We disabled the ability to log in to the server through passwords, so the only way to log in is through matching public and private key pairs. We also closed all ports on the server except the one that is running the website.
