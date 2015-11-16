@@ -1,7 +1,7 @@
 # Overview
 The Models we have chosen to represent the Nobel Prize Database are Prize, Laureate, and Country. There is a Many to 1 relationship between Laureates and Country, since one country can have many laureates, but a laureate is only born in one country. There is a many to many relationship between Prizes and Laureates, since a price can have many laureates and there is nothing preventing a laureate from winning several prizes. The reason we chose these 3 models, is because we believe that they will encompass everything required for this project.
 
-The relationships between the models can be seen in the [UML diagram](https://github.com/rickliao/NobelPrize/blob/master/UML.pdf).
+The relationships between the models can be seen in the ![UML diagram](https://github.com/rickliao/NobelPrize/blob/master/UML.pdf).
 # Models
 The models were created in python using the SQLAlchemy extension of Flask, [Flask-SQLAlchemy](https://pythonhosted.org/Flask-SQLAlchemy/) and can be found [here](https://github.com/rickliao/NobelPrize/blob/master/models.py). 
 
