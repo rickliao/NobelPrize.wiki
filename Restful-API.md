@@ -6,6 +6,8 @@ We built the our restful API to be as simple and as useful as possible. We have 
 What about countries? How come one cannot post information about a country if a country can exist without producing a Nobel Prize winner? We decided the convention that if the country does not exist in our database, then that country has not produced a Nobel Prize winner. After all, this is a Nobel Prize API, if one wants information about countries, there are a ton of countries restful API out there that will provide even more complete information. 
 
 ##Functionality
+The [Apiary](http://docs.nobelprize.apiary.io/#) for those who wants to use the API instantly.
+
 ###List instances
 For each model, we provide API to list out all instances of the model. In addition, our API allows users to search a particular instance of the model by referencing the model's id, or in the case of countries the country code. 
 
