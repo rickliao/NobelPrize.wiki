@@ -3,6 +3,7 @@ The tools we are using are listed below:
 ##Front End
 * [Bootstrap](http://getbootstrap.com/)
 * [DataTables](https://www.datatables.net/)
+* [AngularJS](https://angularjs.org/)
 
 ##Back End
 * [Python3](https://www.python.org/download/releases/3.0/) 
