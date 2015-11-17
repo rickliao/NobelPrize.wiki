@@ -5,7 +5,7 @@ The tools we are using are listed below:
 * [DataTables](https://www.datatables.net/)
 
 ##Back End
-* [Python3](https://www.python.org/download/releases/3.0/) as main language
+* [Python3](https://www.python.org/download/releases/3.0/) 
 * [Flask](http://flask.pocoo.org/) 
 * [Flask SQLAlchemy Extension](https://pythonhosted.org/Flask-SQLAlchemy/)
 * [Flask Rest Extension](https://flask-restless.readthedocs.org/en/latest/index.html)
