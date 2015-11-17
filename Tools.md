@@ -1,5 +1,5 @@
 #Tools
-The tools we use are listed below:
+The tools we are using are listed below:
 ##Front End
 * [Bootstrap](http://getbootstrap.com/)
 * [DataTables](https://www.datatables.net/)
