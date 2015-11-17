@@ -12,6 +12,8 @@
 
 **[Search Capability](https://github.com/rickliao/NobelPrize/wiki/Search-Capability)**
 
+**[Tools](https://github.com/rickliao/NobelPrize/wiki/Tools)**
+
 **[Hosting](https://github.com/rickliao/NobelPrize/wiki/Hosting)**
 
 **[Tests](https://github.com/rickliao/NobelPrize/wiki/tests)**
