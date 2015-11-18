@@ -19,3 +19,5 @@
 **[Tests](https://github.com/rickliao/NobelPrize/wiki/tests)**
 
 **[Other Team's API](https://github.com/rickliao/NobelPrize/wiki/Other-Teams-API)**
+
+**[Stories](https://github.com/rickliao/NobelPrize/wiki/stories)**
