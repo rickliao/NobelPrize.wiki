@@ -9,7 +9,7 @@ One of the major tasks for this phase was to add search functionality to the web
 
 **Story #1**: Implement search functionality  
 **Description**: In code, implement a way to, given a query, return a list of URLs. The URLs are the pages for the laureates, prizes, and countries that match that query.  
-**Complexity**: Not trivial. There was some uncertainty as to how to best accomplish this task, like where the URLs should live (ie the association between URL and its page). Votes ranged from 3 to 8, so we settled in the middle. 
+**Complexity**: Not trivial. There was some uncertainty as to how to best accomplish this task, like where the URLs should live (ie the association between URL and its page). Votes ranged from 3 to 8, so we settled in the middle.  
 **Final Estimation**: 5   
 	
 **Story #2**: Create the search bar  
@@ -24,7 +24,7 @@ One of the major tasks for this phase was to add search functionality to the web
 
 **Story #4**: Contextualize the search  
 **Description**:  
-**Complexity**:  Not trivial. After listening to the description of the problem and implementor's opinion we decided that this would be about as difficult as implementing the search functionality itself. 
+**Complexity**:  Not trivial. After listening to the description of the problem and implementor's opinion we decided that this would be about as difficult as implementing the search functionality itself.  
 **Final Estimation**: 5   
 
 ##Using other team's API
