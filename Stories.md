@@ -23,7 +23,7 @@ One of the major tasks for this phase was to add search functionality to the web
 **Final Estimation**: 2 		
 
 **Story #4**: Contextualize the search  
-**Description**:  
+**Description**: Emphasize the search terms from the search text like Google. For example: if "country" is searched from search text, "Country: United States", "<strong>Country</strong>: United States" should be returned.  
 **Complexity**: Not trivial. After listening to the description of the problem and implementor's opinion we decided that this would be about as difficult as implementing the search functionality itself.  
 **Final Estimation**: 5   
 
