@@ -5,44 +5,44 @@ First we came up with the tasks necessary to accomplish this phase. Then we deci
 
 #Tasks
 ##Search functionality
-Story #1: Implement search functionality
-Description: Given a query return a list of URLs
-Final Estimation: 5 
+Story #1: Implement search functionality  
+Description: Given a query return a list of URLs  
+Final Estimation: 5   
 	
-Story #2: Create the search bar
-Description:
-Final Estimation: 1 
+Story #2: Create the search bar  
+Description:  
+Final Estimation: 1  
 
-Story #3: Create the search page 
-Description:
+Story #3: Create the search page  
+Description:  
 Final Estimation: 2 		
 
-Story #4: Contextualize the search
-Description:
-Final Estimation: 5 
+Story #4: Contextualize the search  
+Description:  
+Final Estimation: 5   
 
 ##Using other team's API
-Story #5: Research way to use Music Mecca website 
-Description:
-Final Estimation: 5
+Story #5: Research way to use Music Mecca website   
+Description:  
+Final Estimation: 5  
 
-Story #6: Implement getting data from Music Mecca API 
-Description:
-Final Estimation: 3
+Story #6: Implement getting data from Music Mecca API   
+Description:  
+Final Estimation: 3  
 
-Story #7: Create Music Mecca page on Website 
-Description:
-Final Estimation: 8	
+Story #7: Create Music Mecca page on Website   
+Description:  
+Final Estimation: 8	 
 
 ##Miscellaneous
-Story #8: Extend technical report 
-Description:
-Final Estimation: 3	
+Story #8: Extend technical report    
+Description:    
+Final Estimation: 3  	  
 
-Story #9: Create presentation
-Description:
-Final Estimation: 2		
+Story #9: Create presentation  
+Description:  
+Final Estimation: 2		  
 
-Story #10: Add finishing touches to Website
-Description: Update statistics. 
-Final Estimation: 2	
+Story #10: Add finishing touches to Website  
+Description: Update statistics.   
+Final Estimation: 2	  
