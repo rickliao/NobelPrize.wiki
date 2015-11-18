@@ -24,22 +24,25 @@ One of the major tasks for this phase was to add search functionality to the web
 
 **Story #4**: Contextualize the search  
 **Description**:  
-**Complexity**:  Not trivial. After listening to the description of the problem and implementor's opinion we decided that this would be about as difficult as implementing the search functionality itself.  
+**Complexity**: Not trivial. After listening to the description of the problem and implementor's opinion we decided that this would be about as difficult as implementing the search functionality itself.  
 **Final Estimation**: 5   
 
 ##Using other team's API
-The other major task was finding a way to utilize another team's website. 
+The other major task was finding a way to utilize another team's website. The group after ours have implemented a music website with artists, labels and releases called Music Mecca. The task encompasses research, figuring out how their API works, understanding the data, thinking up a way to use the data, scraping the API and create a website to display the data in some way. With that in mind we figured the task was pretty complex and decided to break it down.
 
 **Story #5**: Research way to use Music Mecca website   
-**Description**:  
+**Description**: Look through other website to understand data and come up with some useful was to use it.  
+**Complexity**: Not trivial. After having looked trough the other team's website and realizing the limitation in the data set we decided that coming up with a useful and interesting way to use that data would require some work.  
 **Final Estimation**: 5  
 
 **Story #6**: Implement getting data from Music Mecca API   
-**Description**:  
+**Description**: Do the actual data scraping of the API to collect the data and return it in some desirable useful way for how it was decided that it should be used.  
+**Complexity**: Reasonable. Votes ranged from 2 to 3, but we settled on 3 after discussing that the task involved the uncertainty of using another API that at first didn't seem to work as expected according to the apiary documentation. Otherwise, since we are already doing data scraping for our own website, we figured that it wouldn't be too difficult to implement something similar.   
 **Final Estimation**: 3  
 
 **Story #7**: Create Music Mecca page on Website   
-**Description**:  
+**Description**: Creating the page on the website to display something interesting using the data from Music Mecca. Add navigation to get to this page.  
+**Complexity**: Not trivial at all. Votes ranged from 5 to 8 and this one was pretty difficult to decide on. At first glance, it would not seem to be an 8, but it was argued that creating the webpage would involve aesthetic design decisions, and none of us feel very confident about those.   
 **Final Estimation**: 8	 
 
 ##Miscellaneous
