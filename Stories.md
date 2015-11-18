@@ -46,14 +46,19 @@ The other major task was finding a way to utilize another team's website. The gr
 **Final Estimation**: 8	 
 
 ##Miscellaneous
+Aside from the major tasks for this phase there we're some other requirement and things we want to get done for this phase, like finishing up the report and improving some details on the website.
+
 **Story #8**: Extend technical report    
-**Description**:    
+**Description**: Add the new parts on search, other API and stories to the technical report. Tidy up some of the already written sections in response to comments on the last phase.
+**Complexity**: Reasonable. More time consuming than difficult.      
 **Final Estimation**: 3  	  
 
 **Story #9**: Create presentation  
-**Description**:  
+**Description**: Consider the flow of the presentation, what should be included and emphasized given the time constraint. Create the slides. Come up with the critique.   
+**Complexity**: Pretty trivial. Decided on 2 rather than 1 because this task also involves coming up with the critique on both our and the other website which will require some carful thought.   
 **Final Estimation**: 2		  
 
 **Story #10**: Add finishing touches to Website  
-**Description**: Update statistics.   
+**Description**: Make some changes to reflect comments on phase 2. Update the individual statistics.  
+**Complexity**: Pretty trivial. Although this task can be as complex as one decides to make it, we wanted to restrict it to pretty minor changes.  
 **Final Estimation**: 2	  
