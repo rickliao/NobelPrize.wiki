@@ -1,5 +1,5 @@
 #Process
-For phase 3 of the project we were asked to create user stories and rate their complexity in terms of points. Each story is a task pertaining to this part of the project that needs to be accomplished and can be assigned to one person. We followed the common agile method of using fibonacci numbers as the point scale. To vote, we used [planitpoker] (http://www.planitpoker.com). Our stories are on planitpoker are [here](http://www.planitpoker.com/board/#/room/5c73378abe8a4a07b024c241d104eb20).
+For phase 3 of the project we were asked to create user stories and rate their complexity in terms of points. Each story is a task pertaining to this part of the project that needs to be accomplished and can be assigned to one person. We followed the common agile method of using fibonacci numbers as the point scale. To vote, we used [planitpoker] (http://www.planitpoker.com). Our stories on planitpoker are [here](http://www.planitpoker.com/board/#/room/5c73378abe8a4a07b024c241d104eb20).
 
 First we came up with the tasks necessary to accomplish this phase. Then we decided if the task should be one story or if it had several parts to it and needed to be broken down into more stories. After explaining the idea behind the task so that everyone had an idea of the complexity involved, we voted.
 
